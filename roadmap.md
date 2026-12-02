@@ -1,3 +1,6 @@
 - [x] Add three OAuth scorecard tools and version 2.2.0 without changing existing tools or database structure.
 - [x] Run week/validation tests and authenticated dry-run checks without writing scorecard rows.
 - [x] Extract 36-tool manifest and report schemas, evidence, and publishing instructions.
+- [x] Add an isolated SELECT-only Level One Relationship Manager with existing owner-scoped records.
+- [x] Verify preferences, privacy, owner isolation and zero-write behavior with 28 new unit tests, 5 existing Call Sheets tests, and synthetic desktop/mobile browser flows.
+- [x] Confirm only route/navigation additions affect existing UI; Call Sheets, database, messaging, permissions and integrations unchanged. Live multi-user RLS execution is not verified; no deployment performed.

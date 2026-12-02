@@ -15,6 +15,7 @@ import { Orders } from './pages/Orders';
 import { WhatsApp } from './pages/WhatsApp';
 import { Activities } from './pages/Activities';
 import { CallSheets } from './pages/CallSheets';
+import { RelationshipManager } from './pages/RelationshipManager';
 import { DuplicationScorecard } from './pages/DuplicationScorecard';
 import { ImportExport } from './pages/ImportExport';
 import { Deals } from './pages/Deals';
@@ -61,6 +62,7 @@ function App() {
             <Route path="/auth" element={<Auth />} />
             <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
             <Route path="/reset-password" element={<ResetPassword />} />
+            <Route path="/relationship-manager" element={<ProtectedRoute><RelationshipManager /></ProtectedRoute>} />
             <Route
               element={
                 <ProtectedRoute>
